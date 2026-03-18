@@ -1,0 +1,123 @@
+<!--<!DOCTYPE html>-->
+<!--<html xmlns:th="http.//thymleaf.org">-->
+<!--<head>-->
+<!--    <meta charset="UTF-8">-->
+<!--    <title>Title</title>-->
+<!--</head>-->
+<!--<body>-->
+<!--<div>-->
+<!--    <h2>Live Crypto Prices</h2>-->
+<!--    <table>-->
+<!--        <thead>-->
+<!--        <tr>-->
+<!--            <th>Coins</th>-->
+<!--            <th>Price(USD)</th>-->
+<!--            <th>24h Change (%)</th>-->
+
+<!--        </tr>-->
+<!--        </thead>-->
+<!--        <tbody>-->
+<!--        <tr th:each="coin:${coins}">-->
+<!--            <td th:text="${coin.name}"></td>-->
+<!--            <td th:text="${coin.price}"></td>-->
+<!--            <td th:text="${coin.change24h}"></td>-->
+<!--        </tr>-->
+<!--        </tbody>-->
+<!--    </table>-->
+<!--</div>-->
+<!--</body>-->
+<!--</html>-->
+
+
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Live Crypto Prices</title>
+
+    ```
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: white;
+        }
+
+        div {
+            width: 80%;
+            margin: 50px auto;
+            background: #111827;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+
+        h2 {
+            text-align: center;
+            color: #38bdf8;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background: #1e293b;
+            padding: 12px;
+            text-align: left;
+            color: #94a3b8;
+        }
+
+        td {
+            padding: 12px;
+            border-top: 1px solid #1f2937;
+        }
+
+        tr:hover {
+            background: #1f2937;
+        }
+
+        td:nth-child(2) {
+            color: #facc15;
+            font-weight: bold;
+        }
+
+        td:nth-child(3) {
+            font-weight: bold;
+        }
+    </style>
+    ```
+
+</head>
+
+<body>
+<div>
+    <h2>📊 Live Crypto Prices</h2>
+
+    ```
+    <table>
+        <thead>
+        <tr>
+            <th>Coins</th>
+            <th>Price (USD)</th>
+            <th>24h Change (%)</th>
+        </tr>
+        </thead>
+
+        <tbody>
+        <tr th:each="coin : ${coins}">
+            <td th:text="${coin.name}"></td>
+            <td th:text="${coin.price}"></td>
+            <td th:text="${coin.change24h}"></td>
+        </tr>
+        </tbody>
+    </table>
+    ```
+
+</div>
+</body>
+</html>
